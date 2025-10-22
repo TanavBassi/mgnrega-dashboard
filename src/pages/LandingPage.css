@@ -1,0 +1,90 @@
+/* LandingPage.css */
+
+/* Full screen with animated gradient background */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(-45deg, #000000, #1a0000, #000000, #660000);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff;
+}
+
+/* Animation for background gradient */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Center content vertically and horizontally */
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Heading style */
+h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff4d4d;
+  text-shadow: 2px 2px 8px #000;
+  margin-bottom: 2rem;
+}
+
+/* Select dropdown */
+select {
+  padding: 0.8rem 1rem;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  border: 2px solid #ff4d4d;
+  background-color: #1a0000;
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+select:hover, select:focus {
+  border-color: #ff1a1a;
+  box-shadow: 0 0 10px #ff1a1a;
+}
+
+/* Button style */
+button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 10px;
+  border: 2px solid #ff4d4d;
+  background-color: #660000;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff1a1a;
+  border-color: #ff1a1a;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff1a1a;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  select, button {
+    font-size: 1rem;
+    padding: 0.6rem 1rem;
+  }
+}
